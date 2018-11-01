@@ -89,4 +89,4 @@ isinstance(b, int)
 
 配图来自Twitter：@MacciattoS2
 
-![配图1](https://wiki.huihoo.com/images/thumb/8/8d/Devopsgrils01.png/822px-Devopsgrils01.png)
+![配图1](https://wiki.huihoo.com/images/8/80/Devopsgrils02.jpg)
