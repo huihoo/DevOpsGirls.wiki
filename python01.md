@@ -36,3 +36,5 @@ Python的安装有多种方式，这里主要介绍两种：直接安装、Anaco
 完成了以上三个小任务，写点你对Python的认识并截图运行起来的区块链应用的同学就可以提交作业了。
 
 在整个学习过程中若有任何疑问都可提出来交流，期待大家的积极参与。
+
+![配图1](https://wiki.huihoo.com/images/thumb/8/8d/Devopsgrils01.png/822px-Devopsgrils01.png)
